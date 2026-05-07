@@ -1,0 +1,258 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "howItWorks": "Cómo funciona",
+    "pricing": "Precios",
+    "faq": "Preguntas frecuentes",
+    "login": "Iniciar sesión",
+    "tryFree": "Probar gratis",
+    "support": "Soporte",
+    "logout": "Cerrar sesión"
+  },
+  "hero": {
+    "badge": "Inteligencia de video con IA",
+    "title": "Crea mejores videos.",
+    "titleLine2": "Más rápido.",
+    "titleAccent": "Más inteligente.",
+    "subtitle": "FrameIQ analiza cualquier video y lo transforma en insights accionables, prompts de escenas, listas de planos y mejoras listas para viralizar.",
+    "ctaFree": "Comenzar gratis (con anuncios)",
+    "ctaCreator": "Plan Creator — $7.99/mes",
+    "socialProof": "Sin tarjeta de crédito para el plan gratuito · Cancela cuando quieras"
+  },
+  "trust": {
+    "usedBy": "Usado por equipos de"
+  },
+  "howItWorks": {
+    "title": "Tres pasos. Sin fricción.",
+    "subtitle": "De video crudo a insights estructurados en menos de un minuto.",
+    "step1Title": "Sube tu video",
+    "step1Desc": "Arrastra y suelta cualquier archivo MP4, MOV o WEBM. El plan gratuito admite hasta 30 segundos.",
+    "step2Title": "FrameIQ analiza todo",
+    "step2Desc": "Nuestro motor de IA procesa cada fotograma — detectando escenas, objetos, acciones y estilo visual automáticamente.",
+    "step3Title": "Obtén resultados accionables",
+    "step3Desc": "Prompts de escenas, listas de planos, guías de recreación, consejos de mejora y variaciones de estilo — todo listo para usar."
+  },
+  "features": {
+    "title": "Todo lo que necesitas.",
+    "titleAccent": "Nada que no necesitas.",
+    "subtitle": "FrameIQ está diseñado para equipos que valoran la velocidad y la precisión.",
+    "engineTitle": "Motor de Inteligencia de Contenido IA",
+    "engineDesc": "Cada fotograma analizado al instante — escenas, objetos, acciones y marcas de tiempo extraídas automáticamente.",
+    "scenesTitle": "Inteligencia de escenas",
+    "scenesDesc": "Comprende el lenguaje visual, el estado de ánimo y la estructura de cada escena de tu video.",
+    "shotlistTitle": "Generador de lista de planos",
+    "shotlistDesc": "Obtén una lista de planos profesional con ángulos de cámara, duraciones y descripciones.",
+    "recreateTitle": "Recrea este video",
+    "recreateDesc": "Guías de recreación paso a paso para que puedas replicar cualquier estilo de video con tu propio material.",
+    "improveTitle": "Mejóralo",
+    "improveDesc": "Sugerencias de mejora impulsadas por IA para aumentar la retención, energía y viralidad.",
+    "variationsTitle": "Variaciones",
+    "variationsDesc": "Genera versiones alternativas del concepto de tu video en segundos."
+  },
+  "useCases": {
+    "title": "Para equipos que no pueden permitirse perder tiempo.",
+    "subtitle": "FrameIQ se adapta a lo que necesitas analizar.",
+    "creatorsTitle": "Creadores de contenido",
+    "creatorsDesc": "Extrae los mejores momentos de tus grabaciones y edita más rápido con insights estructurados.",
+    "editorsTitle": "Editores de video",
+    "editorsDesc": "Obtén listas de planos y desglose de escenas al instante — sin registro manual.",
+    "marketersTitle": "Marketers",
+    "marketersDesc": "Identifica qué elementos visuales aparecen en tus campañas y cuándo — optimiza el impacto.",
+    "studentsTitle": "Estudiantes de cine",
+    "studentsDesc": "Analiza material de referencia con marcas de tiempo y categorías para acelerar el aprendizaje.",
+    "agenciesTitle": "Agencias y estudios",
+    "agenciesDesc": "Automatiza el registro de material y los desglosespre de producción antes de entrar al montaje.",
+    "brandsTitle": "Equipos de marca",
+    "brandsDesc": "Asegura la consistencia visual en tu biblioteca de videos con análisis de estilo estructurado."
+  },
+  "testimonials": {
+    "title": "Equipos reales. Resultados reales."
+  },
+  "why": {
+    "title": "¿Por qué FrameIQ?",
+    "creatorsTitle": "Diseñado para creadores",
+    "creatorsDesc": "Cada función está diseñada para lo que los creadores de video realmente necesitan, sin complejidad innecesaria.",
+    "fastTitle": "Rápido, simple y potente",
+    "fastDesc": "Sube tu video y obtén resultados en segundos. Sin configuración, sin curva de aprendizaje.",
+    "valueTitle": "Gran valor a bajo precio",
+    "valueDesc": "Inteligencia de video de nivel profesional a una fracción de lo que cobran las agencias por el mismo análisis."
+  },
+  "pricing": {
+    "title": "Comienza gratis. Escala cuando estés listo.",
+    "subtitle": "Sin compromisos. Sin letra pequeña.",
+    "popular": "⭐ Más popular",
+    "free": {
+      "name": "Gratuito básico",
+      "price": "$0/mes",
+      "sub": "con anuncios",
+      "desc": "Explora FrameIQ gratis",
+      "cta": "Comenzar gratis (con anuncios)",
+      "features": [
+        "1 análisis / día",
+        "Prompt de estilo global",
+        "Detección básica de objetos",
+        "Máx. 30s de video"
+      ],
+      "missing": [
+        "Sin variaciones",
+        "Sin guía de recreación",
+        "Sin mejoras",
+        "Incluye anuncios",
+        "Marca de agua en exportaciones"
+      ]
+    },
+    "creator": {
+      "name": "Creator",
+      "price": "$7.99/mes",
+      "sub": "",
+      "desc": "Para creadores serios",
+      "cta": "Probar plan Creator",
+      "features": [
+        "10 análisis / día",
+        "Sin anuncios",
+        "Prompts de escenas",
+        "Lista de planos (básica)",
+        "3 variaciones / video",
+        "Guía de recreación simple",
+        "Sugerencias de mejora",
+        "Sin marca de agua",
+        "Máx. 60s de video"
+      ],
+      "missing": []
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$14.99/mes",
+      "sub": "",
+      "desc": "Para usuarios avanzados y estudios",
+      "cta": "Ir a Pro",
+      "features": [
+        "Análisis ilimitados",
+        "Sin anuncios",
+        "Lista de planos PRO",
+        "Variaciones ilimitadas",
+        "Guía de recreación avanzada",
+        "Optimización viral",
+        "Exportar todos los prompts",
+        "Videos de 3 minutos",
+        "Cola prioritaria",
+        "Soporte rápido"
+      ],
+      "missing": []
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "q1": "¿El plan gratuito incluye anuncios?",
+    "a1": "Sí — el plan gratuito básico incluye anuncios para hacerlo sostenible. Actualiza a Creator o Pro para una experiencia sin anuncios.",
+    "q2": "¿Puedo recrear cualquier video?",
+    "a2": "¡Sí! Los planes Creator y Pro incluyen guías de recreación con instrucciones paso a paso para replicar cualquier estilo de video con tu propio material.",
+    "q3": "¿Almacenan mis videos?",
+    "a3": "No. Tus videos se procesan de forma efímera y nunca se almacenan ni comparten. La privacidad está integrada en nuestra arquitectura.",
+    "q4": "¿FrameIQ es para principiantes o profesionales?",
+    "a4": "Para ambos. La interfaz es lo suficientemente simple para principiantes, y los resultados son lo suficientemente detallados para editores y directores profesionales."
+  },
+  "cta": {
+    "title": "Empieza a analizar tus videos hoy.",
+    "subtitle": "Sin tarjeta de crédito. 1 análisis gratuito por día. Resultados en segundos.",
+    "free": "Comenzar gratis (con anuncios)",
+    "creator": "Plan Creator — $7.99/mes"
+  },
+  "footer": {
+    "tagline": "Inteligencia de video con IA. Rápido.",
+    "productLabel": "Producto",
+    "legalLabel": "Legal",
+    "productLinks": ["Funciones", "Precios", "Demo", "Docs API"],
+    "legalLinks": ["Privacidad", "Términos de uso", "Contacto"],
+    "copyright": "FrameIQ Studio — © 2026. Todos los derechos reservados.",
+    "links": ["Privacidad", "Términos", "Soporte", "Contacto"]
+  },
+  "dashboard": {
+    "engineStatus": "Motor en espera",
+    "leftPanel": {
+      "title": "Análisis de video",
+      "subtitle": "Sube un video para explorar el desglose."
+    },
+    "rightPanel": {
+      "title": "Salida de inteligencia de contenido"
+    },
+    "actions": {
+      "sectionTitle": "¿Qué quieres hacer con tu video?",
+      "sectionSubtitle": "Elige una acción rápida para comenzar.",
+      "fullAnalysis": "Análisis completo de video",
+      "fullAnalysisDesc": "Desglose completo de cada fotograma, escena y elemento.",
+      "shotList": "Lista de planos",
+      "shotListDesc": "Desglose técnico fotograma a fotograma con datos de cámara.",
+      "objectDetection": "Detección de objetos y acciones",
+      "objectDetectionDesc": "Identifica objetos, personas y acciones con marcas de tiempo.",
+      "timestamps": "Marcas de tiempo automáticas",
+      "timestampsDesc": "Genera marcas de tiempo precisas para cada momento clave.",
+      "narrative": "Resumen narrativo",
+      "narrativeDesc": "Extrae el arco de la historia y la intención detrás del metraje.",
+      "visualStyle": "Desglose de estilo visual",
+      "visualStyleDesc": "Analiza color, iluminación y estilo cinematográfico."
+    },
+    "chat": {
+      "placeholder": "Pregunta sobre tu video..."
+    },
+    "footer": {
+      "copyright": "FrameIQ Studio — © 2026",
+      "links": ["Privacidad", "Términos", "Soporte", "Contacto"]
+    }
+  },
+  "uploadZone": {
+    "title": "Sube tu video",
+    "formats": "MP4, MOV, WEBM",
+    "maxDuration": "Máx. 30 segundos (Plan gratuito)",
+    "dropHere": "Suelta tu video aquí",
+    "orClick": "o haz clic en el botón de abajo",
+    "selectBtn": "Seleccionar video",
+    "analyzing": "Analizando tu video…",
+    "analyzeDesc": "Esto puede tardar unos segundos",
+    "poweredBy": "Impulsado por el motor de IA cinematográfico"
+  },
+  "intelligence": {
+    "tabs": {
+      "style": "Estilo global",
+      "scenes": "Escenas",
+      "shots": "Lista de planos",
+      "guide": "Guía de recreación",
+      "improve": "Mejoras",
+      "variations": "Variaciones"
+    },
+    "buttons": {
+      "copyAll": "Copiar todo",
+      "copied": "¡Copiado!",
+      "recreate": "Recrear este video",
+      "variations": "Generar variaciones",
+      "copy": "Copiar",
+      "copyDone": "Copiado"
+    },
+    "sections": {
+      "globalStyle": "Prompt de estilo global",
+      "scenes": "Prompts de escenas",
+      "shots": "Lista de planos",
+      "guide": "Guía de recreación",
+      "improve": "Sugerencias de mejora",
+      "variations": "Variaciones de estilo"
+    }
+  },
+  "heroMockup": {
+    "windowTitle": "FrameIQ Studio — análisis en curso",
+    "analyze": "ANALIZAR",
+    "complete": "COMPLETO",
+    "processing": "Procesando…",
+    "analysisComplete": "Análisis completo",
+    "analyzingAI": "Analizando video con IA…",
+    "detectedResults": "RESULTADOS DETECTADOS",
+    "processing2": "procesando",
+    "awaitingResults": "Esperando resultados…",
+    "results": [
+      { "time": "00:01", "label": "Figuras borrosas detectadas", "type": "Objeto" },
+      { "time": "00:02", "label": "Movimiento humano", "type": "Acción" },
+      { "time": "00:03", "label": "Ambiente interior", "type": "Escena" },
+      { "time": "00:04", "label": "Iluminación artificial", "type": "Estilo visual" },
+      { "time": "00:05", "label": "Desenfoque de movimiento", "type": "Técnica" }
+    ]
+  }
+}
